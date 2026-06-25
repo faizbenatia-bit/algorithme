@@ -7,7 +7,7 @@ VAR
 BEGIN
 
     Longueur := 0;
-    Mots := 1;
+    Mots := 0;
     Voyelles := 0;
 
     while C <> '.' do
@@ -21,7 +21,7 @@ BEGIN
         end if;
     end while;
 
-writeln('Longueur du texte : ', Longueur);
+writeln('Longueur du texte : ', Longueur+1);
 writeln('Nombre de mots : ', Mots); 
 writeln('Nombre de voyelles : ', Voyelles);
 
