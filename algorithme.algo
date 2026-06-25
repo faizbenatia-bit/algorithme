@@ -1,0 +1,28 @@
+ALGORITHM algorithm
+
+VAR
+    Longueur, Mots, Voyelles: INTEGER;
+    C: CHAR;
+
+BEGIN
+
+    Longueur := 0;
+    Mots := 1;
+    Voyelles := 0;
+
+    while C <> '.' do
+        READ(C);
+        Longueur := Longueur + 1;
+
+        if C = ' ' then
+            Mots := Mots + 1;
+        else if C IN ['a', 'e', 'i', 'o', 'u', 'A', 'E', 'I', 'O', 'U'] then
+            Voyelles := Voyelles + 1;
+        end if;
+    end while;
+
+writeln('Longueur du texte : ', Longueur);
+writeln('Nombre de mots : ', Mots); 
+writeln('Nombre de voyelles : ', Voyelles);
+
+END
